@@ -38,5 +38,3 @@ Depending on the current implementation, the project may include:
 
 ---
 
-## 📂 Project Structure
-
